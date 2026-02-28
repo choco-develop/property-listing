@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "Modern 3-Bedroom Duplex",
+    "location": "Lekki Phase 1, Lagos",
+    "price": 85000000,
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "landSizeSqm": 320,
+    "imageUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    "amenities": ["Swimming Pool", "24/7 Security", "Parking Space", "Fitted Kitchen"]
+  },
+  {
+    "id": 2,
+    "title": "Cozy 2-Bedroom Apartment",
+    "location": "Yaba, Lagos",
+    "price": 45000000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "landSizeSqm": 150,
+    "imageUrl": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0",
+    "amenities": ["Elevator", "Backup Generator", "CCTV", "Balcony"]
+  },
+  {
+    "id": 3,
+    "title": "Luxury 5-Bedroom Detached House",
+    "location": "Banana Island, Lagos",
+    "price": 350000000,
+    "bedrooms": 5,
+    "bathrooms": 6,
+    "landSizeSqm": 600,
+    "imageUrl": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d",
+    "amenities": ["Private Cinema", "Swimming Pool", "Gym Room", "Smart Home System"]
+  },
+  {
+    "id": 4,
+    "title": "Affordable 3-Bedroom Bungalow",
+    "location": "Ibadan, Oyo State",
+    "price": 28000000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "landSizeSqm": 400,
+    "imageUrl": "https://images.unsplash.com/photo-1570129477492-45c003edd2be",
+    "amenities": ["Large Compound", "Borehole", "Fenced Gate", "Solar Panels"]
+  },
+  {
+    "id": 5,
+    "title": "Stylish 4-Bedroom Terrace",
+    "location": "Abuja, FCT",
+    "price": 120000000,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "landSizeSqm": 350,
+    "imageUrl": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e",
+    "amenities": ["Rooftop Lounge", "Security Post", "Servant Quarters", "Modern Kitchen"]
+  }
+]
